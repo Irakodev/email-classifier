@@ -1,14 +1,15 @@
 # Email Classifier
 
-Python automation that classifies emails using OpenAI GPT.
+Real-time email classification with OpenAI API · confidence scoring
 
 ## Stack
 - Python
 - OpenAI API (gpt-4o-mini)
+- Async Workers
 - python-dotenv
 
 ## Categories
-`suporte` `vendas` `spam` `urgente` `duvida`
+`Customer Support` `Sales Lead` `Critical Alert` `Spam` `Technical Inquiry`
 
 ## How to run
 1. Clone the repository
@@ -18,4 +19,4 @@ Python automation that classifies emails using OpenAI GPT.
 
 ## Demo
 
-![Terminal Output](assets/demo.png)
+![Email Classifier Demo](assets/demo.png)
